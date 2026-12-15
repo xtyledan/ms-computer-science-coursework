@@ -1,44 +1,18 @@
-# CS-510 Operating Systems Principles
+# CS-510 | Operating Systems Principles
 
-## Course Overview
+Python exercises that connect operating system theory to observable resource usage and process behavior.
 
-CS-510 Operating Systems Principles explores how applications interact with operating systems and the underlying patterns used to build, deploy, and run modern software systems. The course focuses on understanding how operating systems manage resources, support multiple users and applications, and provide the foundation for software that runs across diverse platforms.
+## Featured project
 
-Modern software systems operate in complex environments. Applications may run on multiple operating systems, interact with cloud platforms, aggregate data from many sources, and provide access across a wide range of devices. Understanding the interaction between software and operating systems is critical for designing reliable, scalable applications.
+[OS Performance and Optimization Simulator](OS%20Performance%20and%20Optimization%20Simulator/) collects CPU, memory, swap and disk statistics and demonstrates threads and exception handling. The work is relevant to system diagnostics and operational troubleshooting.
 
-## Real-World Context
+## Explore coursework
 
-Operating systems knowledge becomes especially important when software must run across different environments. For example, a single C++ application may need to compile and run on both Windows and AIX (an IBM Linux-based system), requiring developers to manage cross-platform compatibility while maintaining a unified codebase.
+- [CPU Scheduling and Memory Management](CPU%20Scheduling%20and%20Memory%20Management/)
+- [Exploring System Resources with Python](Exploring%20System%20Resources%20with%20Python/)
+- [Process Inspection with Python](Process%20Inspection%20with%20Python/)
+- [Thread Management with Python](Thread%20Management%20with%20Python/)
 
-In modern architectures, this complexity increases significantly. Backend services often run on Linux-based cloud infrastructure while supporting client applications across platforms such as Android, iOS, Xbox, Amazon Fire TV, Roku, and smart TVs. These environments combine operating systems, platforms, networking, and distributed infrastructure to deliver software globally.
+## Skills
 
-Understanding how operating systems coordinate processing, memory, storage, and application execution is essential to building systems that function correctly in these environments.
-
-## Course Approach
-
-This course approaches operating system concepts in incremental steps. Complex systems are broken down into smaller components to build understanding gradually, then reassembled to form a complete picture of how operating systems function.
-
-Key topics include:
-
-- Process and resource management  
-- Memory management  
-- File systems  
-- Concurrency and scheduling  
-- System-level interactions between applications and the OS  
-
-## Tools and Technologies
-
-Python is used throughout the course as a practical tool to explore operating system behavior. Programs written during the course will interact with system resources and help demonstrate how operating systems manage processes, users, and computational workloads.
-
-While Python is used for assignments, the course focuses primarily on operating system concepts rather than deep Python programming. Standard constructs such as functions and basic library usage are sufficient for completing coursework.
-
-## Repository Contents
-
-This directory contains coursework and programming assignments completed for CS-510, including:
-
-- Weekly programming assignments  
-- Operating system exploration exercises  
-- System interaction scripts  
-- Supporting documentation
-
-The materials in this folder demonstrate practical exploration of operating system behavior through code and analysis.
+Python, psutil, process inspection, concurrency, resource monitoring and error handling. These exercises develop the ability to reason about how applications use operating system resources.

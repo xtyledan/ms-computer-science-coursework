@@ -1,44 +1,23 @@
-# CS-530 Artificial Intelligence Principles and Applications
+# CS-530 | Artificial Intelligence Principles and Applications
 
-## Course Overview
+Applied exploration of AI-assisted software development, prompt design, output evaluation and responsible use.
 
-CS-530 Artificial Intelligence (AI) Principles and Applications explores how artificial intelligence systems are applied across disciplines and the underlying approaches used to build, evaluate, and deploy modern AI-driven solutions. The course focuses on understanding how AI models process data, support decision-making, and enable applications across a wide range of domains.
+## Featured work
 
-Modern AI systems operate in complex environments. Applications may integrate machine learning models, interact with large datasets, and deliver functionality across platforms and services. Understanding how AI systems are designed and applied is critical for developing effective, scalable solutions.
+[AI-assisted code evaluation project](CS-530%20Project/) contains a written project and two conversation exports documenting interactions around code snippets. It is a technical analysis artifact rather than a deployed AI product.
 
-## Real-World Context
+[Responsible coding exercise](AI%20Prompts%20and%20Responsible%20Coding/) includes a Python game script and an intellectual-property journal.
 
-Artificial intelligence knowledge becomes especially important when systems must operate across diverse use cases and industries. For example, AI models may be used in applications such as natural language processing and computer vision, requiring developers to evaluate performance, accuracy, and applicability in different contexts.
+## Further coursework
 
-In modern architectures, this complexity increases significantly. AI systems are often deployed within cloud-based environments and integrated into applications that serve users across multiple platforms. These environments combine data processing, model training, and system integration to deliver intelligent functionality at scale.
+- [Advanced Prompt Engineering for AI Applications](Advanced%20Prompt%20Engineering%20for%20AI%20Applications/)
+- [Conversing With GitHub Copilot](Conversing%20With%20GitHub%20Copilot/)
+- [Ethical Considerations in Prompt Engineering](Ethical%20Considerations%20in%20Prompt%20Engineering/)
+- [Exploring Neural Networks](Exploring%20Neural%20Networks/)
+- [Introduction to Prompt Engineering](Introduction%20to%20Prompt%20Engineering/)
+- [Security and Transparency Risks](Security%20and%20Transparency%20Risks/)
+- [The Impact of GitHub Copilot and Other LLMs on Software Development](The%20Impact%20of%20GitHub%20Copilot%20and%20Other%20LLMs%20on%20Software%20Development/)
 
-Understanding how AI systems are developed, evaluated, and applied is essential to building solutions that function effectively in these environments.
+## Skills and professional relevance
 
-## Course Approach
-
-This course approaches artificial intelligence concepts in incremental steps. Complex ideas are broken down into smaller components to build understanding gradually, then combined to form a complete view of how AI systems operate and are applied.
-
-Key topics include:
-
-- Applications of artificial intelligence across disciplines  
-- Prompt engineering techniques  
-- Ethical considerations in AI systems  
-- Machine learning and deep learning fundamentals  
-- Evaluation of AI tools and outputs  
-
-## Tools and Technologies
-
-Python-based environments and AI tools are used throughout the course to explore artificial intelligence concepts. Students interact with platforms and resources that support experimentation with AI models and workflows.
-
-The course also incorporates tools such as zyBooks for guided learning, Codio for development environments, and Git and GitHub for version control and project work.
-
-## Repository Contents
-
-This directory contains coursework and assignments completed for CS-530, including:
-
-- AI-focused activities and exercises  
-- Prompt engineering practice tasks  
-- Code evaluation and debugging work  
-- Supporting documentation  
-
-The materials in this folder demonstrate practical exploration of artificial intelligence concepts through applied work and analysis.
+Prompt design, AI output review, Python, GitHub Copilot, security and transparency analysis. The emphasis is evaluating generated work rather than treating generated code as inherently correct.

@@ -1,39 +1,25 @@
-<h1 align="center"> OS Performance and Optimization Simulator with Python</h1>
+# OS Performance and Optimization Simulator
 
-## Learning Objectives
+A Python diagnostic exercise that reports host resource statistics and demonstrates basic concurrent execution. It is intended for learning system behavior, not for production monitoring or benchmarking.
 
-By the end of this module, the following objectives are demonstrated:
+## Implementation
 
-- Implement disk allocation in a Python-based OS simulator  
-- Simulate CPU usage and process scheduling strategies  
-- Apply memory management techniques for stability and security  
-- Use concurrency and threading to model parallel system operations  
-- Implement error handling for system-level failures  
+- Reports file metadata and disk capacity using `os` and `psutil`.
+- Reports virtual memory, swap, CPU utilization and process information.
+- Starts and joins two threads to demonstrate execution and identification.
+- Demonstrates handling a division-by-zero exception.
 
-## Module Overview
+[Source code](main.py)
 
-Modern operating systems must efficiently manage resources while maintaining security and reliability under high workloads. In enterprise environments, poor resource management can lead to performance degradation, system instability, and increased vulnerability to failures.
+## Running locally
 
-This module transitions from operating system evaluation to implementation by developing a Python-based OS performance and optimization simulator. The simulator models key operating system behaviors, allowing system performance to be analyzed and optimized before deployment in a production environment.
+Use Python 3.11 or newer (`datetime.UTC` is used). Install psutil in an isolated environment and run the script from its directory. The repository includes a local `psutil` directory; if it is incompatible with your platform, copy `main.py` to a clean working directory before installing the dependency.
 
-The program focuses on core OS components, including CPU scheduling, memory management, disk allocation, and resource distribution. It also incorporates concurrency to reflect how real systems execute multiple operations simultaneously. Error handling mechanisms are included to simulate failure states and improve system resilience.
+```sh
+python -m pip install psutil
+python main.py
+```
 
-By modeling these behaviors, the simulator provides insight into how optimization strategies impact system efficiency, stability, and security.
+## Validation and limitations
 
-## OS Performance and Optimization Simulator Program
-
-The Python program developed for this module demonstrates operating system performance through simulation of resource management and optimization techniques.
-
-### How the Code Manages System Performance
-
-The program implements disk allocation by assigning storage resources to processes based on availability. This simulates how operating systems manage data storage and ensures that allocation remains efficient under increasing workloads.
-
-The program simulates CPU usage through process scheduling algorithms. Processes are assigned priorities and execution times, and the scheduler determines execution order. Priority-based scheduling ensures that critical tasks receive CPU access first, improving responsiveness and system efficiency.
-
-The program applies memory management techniques by allocating and deallocating memory dynamically as processes execute. This prevents memory exhaustion and enforces separation between processes, improving both system stability and security.
-
-The program uses concurrency and threading through Python’s `threading` module. Multiple threads simulate independent system operations such as CPU scheduling, memory monitoring, and disk access. This reflects real-world OS behavior where multiple processes execute simultaneously.
-
-The program includes error handling using exception management to simulate failure states such as memory allocation errors, disk access failures, or invalid process requests. These mechanisms ensure that the system continues operating even when errors occur, demonstrating fault tolerance.
-
-Because scheduling and thread execution are controlled by the operating system, the order of operations and outputs may vary between executions.
+Output depends on the host and permissions. No benchmark or test pass is asserted. A future improvement would separate resource collection from display and add mocked tests for resource metrics.

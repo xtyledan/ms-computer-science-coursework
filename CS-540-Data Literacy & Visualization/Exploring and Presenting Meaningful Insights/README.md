@@ -1,38 +1,22 @@
-# CS-540 Data Literacy & Visualization
+# Population and Unemployment Analysis
 
-## Module Nine Overview
+A notebook-based academic analysis of public population and unemployment datasets, intended to demonstrate the preparation and communication of information for different stakeholders.
 
-Module Nine brings together the skills developed throughout **CS-540 Data Literacy & Visualization** in a final project. Students gather data for an organizational decision, create visualizations that reveal key insights, and use those findings to build a data-driven narrative.
+## Approach
 
-The project begins with identifying the decision the data should support and the audience who needs to understand it. Students then select relevant data and create visualizations that make trends, patterns, or gaps clear. The final narrative connects those findings to conclusions that can inform action.
+The notebook identifies USDA Economic Research Service sources, loads CSV files, inspects missing values, duplicates and geographic identifiers, and proceeds to preprocessing and visualization. Data quality checks are important when joining independently published datasets.
 
-## Real-World Context
+[Analysis notebook](Module_Nine_Project.ipynb) · [Written project](9-1%20Project_%20From%20Data%20to%20Decisions_%20Exploring%20and%20Presenting%20Meaningful%20Insights.docx)
 
-Organizations use data to evaluate performance, understand trends, identify problems, and plan improvements. Data professionals must determine which information is relevant, present it accurately, and explain why the findings matter to stakeholders.
+## Reproduction
 
-A useful visualization does more than display numbers. It helps an audience see an insight that relates to a specific decision. A data-driven narrative provides the context needed to understand that insight and its connection to organizational goals.
+Use a Python environment with Jupyter, NumPy, pandas, Matplotlib and seaborn. Obtain the source files from the [USDA county-level datasets](https://www.ers.usda.gov/data-products/county-level-data-sets/) and place the expected versions at `data/PopulationEstimates.csv` and `data/Unemployment2023.csv`, relative to the notebook. Those inputs and the referenced `requirements.txt` were not found in the repository inventory. Install dependencies separately before executing the notebook; skip its requirements-file installation cell if the file is unavailable.
 
-## Module Approach
+```sh
+python -m pip install jupyter numpy pandas matplotlib seaborn
+jupyter notebook Module_Nine_Project.ipynb
+```
 
-Module Nine consists of a project that applies skills from earlier modules. The work moves from data gathering through visualization to communicating conclusions.
+## Limitations
 
-Key steps include:
-
-- Define the decision the analysis will support
-- Identify the intended audience and its information needs
-- Gather relevant data
-- Analyze the data for trends, patterns, and gaps
-- Create visualizations suited to the findings
-- Develop a narrative that connects the findings to actionable conclusions
-
-## Module Nine Learning Objectives
-
-By the end of Module Nine, students will be able to:
-
-- Gather data required to inform organizational decision-making
-- Create data visualizations that reveal key insights
-- Use data visualizations to support a data-driven narrative
-
-## Repository Contents
-
-This repository contains the **CS-540 Module Nine project** and its supporting materials. The project demonstrates how data gathering, visualization, and clear communication can turn raw data into insights that support organizational decisions.
+The notebook was inspected but not rerun. No numerical findings or reproducibility claims are made here. Future work should pin dependencies, document source file versions and export representative charts from a verified execution.

@@ -1,62 +1,58 @@
-# M.S. Computer Science | Software Engineering
+# Tyler Daniels | Graduate Software Engineering Portfolio
 
-**Graduate coursework and applied projects at Southern New Hampshire University.**
+Applied projects and coursework from the M.S. in Computer Science, Software Engineering concentration, at Southern New Hampshire University. My work spans application development, interface design, data analysis, system diagnostics and software quality.
 
-[![Python Validation](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/python-validation.yml/badge.svg)](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/python-validation.yml) [![Code Quality](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/code-quality.yml/badge.svg)](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/code-quality.yml) [![CodeQL](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/codeql.yml/badge.svg)](https://github.com/xtyledan/ms-computer-science-coursework/actions/workflows/codeql.yml)
+[Personal portfolio](https://xtyledan.github.io/) · [GitHub profile](https://github.com/xtyledan)
 
-[Portfolio](https://xtyledan.github.io/) · [GitHub Profile](https://github.com/xtyledan) · [MIT License](LICENSE)
+## Featured work
 
-## What this repository contains
-
-A version-controlled record of coursework across operating systems, AI, data visualization, interface design and software engineering. Individual folders contain academic assignments, code and written work. **This is a collection of different exercises, not one deployable application.**
-
-## Learning areas
-
-```mermaid
-flowchart LR
-    A[Computer science foundation] --> B[Operating systems]
-    A --> C[AI and data]
-    A --> D[UX and interfaces]
-    B --> E[Applied software engineering]
-    C --> E
-    D --> E
-```
-
-*Conceptual map of study areas, not an application architecture diagram.*
-
-| Course | Focus | Browse |
+| Project | Problem addressed | Engineering evidence |
 | --- | --- | --- |
-| CS-510 | Operating systems, processes, concurrency and system resources | [Coursework](CS-510-Operating-Systems/) |
-| CS-530 | AI concepts and applied problem solving | [Coursework](CS-530-Artificial-Intelligence-Principles-and-Applications/) |
-| CS-540 | Data literacy, exploratory analysis and visualization | [Coursework](CS-540-Data%20Literacy%20%26%20Visualization/) |
-| CS-560 | UI design, prototyping and evaluation | [Coursework](CS-560-UI-Design-and-Implementation/) |
-| CS-600 | Software design, development and engineering decisions | [Coursework](CS-600-Software-Design-and-Development/) |
+| [Sales Guru+](CS-600-Software-Design-and-Development/Software%20Design%20and%20Application%20Implementation/salesguru/) | Organizing customers, products and sales invoices | Java, Spring Boot, PostgreSQL, validation and service tests |
+| [UI/UX design case study](CS-560-UI-Design-and-Implementation/) | Designing understandable workflows and interfaces across screen sizes | Wireframes, responsive dashboard captures and validation artifacts |
+| [Population and unemployment analysis](CS-540-Data%20Literacy%20%26%20Visualization/Exploring%20and%20Presenting%20Meaningful%20Insights/) | Combining public datasets to support stakeholder analysis | Python, pandas, data quality checks and visualizations |
+| [OS performance simulator](CS-510-Operating-Systems/OS%20Performance%20and%20Optimization%20Simulator/) | Understanding resource usage and concurrent execution | Python, psutil, CPU and memory inspection, threading |
 
-## How to explore and run assignments
+### Design and implementation previews
 
-1. Choose a course from the table and open the relevant module or assignment directory.
-2. Read that directory's README or supporting instructions, where available.
-3. Identify the language, inputs and dependencies of the selected exercise before running it.
-4. Avoid assuming every directory uses the same environment or has an executable entry point.
+![CampusSpot low-fidelity wireframe artifact](CS-560-UI-Design-and-Implementation/User%20Journeys%20and%20Wireframes/campusspot-wireframes.png)
 
-**Example:** The [CS-510 operating systems exercises](CS-510-Operating-Systems/) include Python-based explorations of processes and system resources. Run individual scripts using their instructions rather than attempting to run the entire repository.
+*CampusSpot wireframes: early interface design evidence.*
+
+![Desktop dashboard responsive design coursework](CS-560-UI-Design-and-Implementation/Accessibility%20and%20Responsive%20Design/desktop-dashboard.png)
+
+*Responsive dashboard exercise: separate implementation evidence from CS-560.*
+
+## Technical skills
+
+![Java](https://img.shields.io/badge/Java-21-555555) ![Python](https://img.shields.io/badge/Python-555555) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5.6-555555) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-555555)
+
+| Area | Skills and tools |
+| --- | --- |
+| Application engineering | Java, Spring Boot, Spring Data JPA, Thymeleaf, Maven, PostgreSQL |
+| Data and systems | Python, pandas, NumPy, Matplotlib, seaborn, Jupyter, psutil |
+| Interface design | User journeys, wireframing, prototyping, responsive layouts, usability evaluation |
+| Quality | Input validation, service tests, defect analysis, Git and GitHub Actions |
+
+## Explore by course
+
+| Course | Focus |
+| --- | --- |
+| [CS-510](CS-510-Operating-Systems/) | Operating systems and diagnostics |
+| [CS-530](CS-530-Artificial-Intelligence-Principles-and-Applications/) | AI and responsible coding |
+| [CS-540](CS-540-Data%20Literacy%20%26%20Visualization/) | Data literacy and visualization |
+| [CS-560](CS-560-UI-Design-and-Implementation/) | UI/UX design and implementation |
+| [CS-600](CS-600-Software-Design-and-Development/) | Software design and development |
+| [CS-630](CS-630-Software-Testing-and-QA/) | Software testing and QA |
+
+## Repository scope
+
+This is a collection of independent academic projects, not a single deployable application. See individual project documentation for prerequisites and limitations. Existing coursework is retained in its original directories.
 
 ## Continuous integration
 
-The following workflows are checked in:
+[Python validation](.github/workflows/python-validation.yml) · [Code quality](.github/workflows/code-quality.yml) · [CodeQL](.github/workflows/codeql.yml)
 
-- [Python coursework validation](.github/workflows/python-validation.yml)
-- [Code quality](.github/workflows/code-quality.yml)
-- [CodeQL analysis](.github/workflows/codeql.yml)
+Repository-wide checks do not establish that every independent project builds or passes its own tests.
 
-Workflow status is visible under [GitHub Actions](https://github.com/xtyledan/ms-computer-science-coursework/actions). A successful general repository check **does not guarantee that every independent assignment runs without additional requirements**.
-
-## Engineering decisions
-
-Organizing projects by course preserves context, while Git and automation make changes reviewable. A monorepository simplifies discovering work but also means assignments can have different dependencies and levels of completeness.
-
-## Limits
-
-No unified live deployment, single installation command or comprehensive integration test suite exists for this coursework collection. The conceptual diagram above is not a project screenshot. For runnable projects with actual captures and dedicated test suites, see [TkForge](https://github.com/xtyledan/TkForge-Visual-Tkinter-GUI-Builder) and [Animal Rescue Explorer](https://github.com/xtyledan/Animal-Rescue-Explorer-Local-Data-Dashboard).
-
-**License:** [MIT](LICENSE). Individual academic content may have additional course or third-party restrictions; verify before redistributing.
+[Portfolio improvement report](PORTFOLIO_IMPROVEMENTS.md)

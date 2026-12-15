@@ -1,71 +1,32 @@
-<h1 align="center"> CS-600 Software Design and Development</h1>
+# CS-600 | Software Design and Development
 
-## Course Overview
+Applied software engineering coursework covering application architecture, data modeling, integration, security and testing.
 
-**CS-600 Software Design and Development** focuses on applying the software development lifecycle (SDLC) to the design and development of high-quality, scalable software applications. Throughout the course, students use software engineering best practices to analyze problems, design software solutions, implement application features, and evaluate development decisions across the software lifecycle.
+## Featured project: Sales Guru+
 
-Effective software development requires more than writing functional code. Developers must understand business requirements, system architecture, data models, security considerations, integration requirements, and long-term maintainability. This course develops the critical-thinking and problem-solving skills needed to transform complex problems into structured software-based solutions.
+[Sales Guru+ application](Software%20Design%20and%20Application%20Implementation/salesguru/) is a Java web application for customer, product and invoice workflows. Its source includes page controllers, services, repositories, database scripts and tests. It demonstrates the relationship between business rules, persistence and user-facing workflows.
 
-## Real-World Context
+## Additional engineering work
 
-Modern software systems must be designed to meet business needs while remaining scalable, maintainable, secure, and adaptable. Software developers and engineers routinely evaluate requirements, select appropriate development methodologies, design application architecture, create data models, integrate frameworks and APIs, and test software components before deployment.
+![Margent Books design diagrams](Business%20Strategy%20and%20Database%20Connectivity/margent-books-diagrams.png)
 
-The course connects these responsibilities to practical software engineering scenarios. Students examine how domain-driven design, lifecycle methodologies, application frameworks, security practices, integration planning, and software testing influence the quality and sustainability of software systems.
+[Database connectivity and business design](Business%20Strategy%20and%20Database%20Connectivity/) includes Spring JPA coursework and architecture evidence.
 
-Understanding software design and development principles enables developers to make informed technical decisions and create applications that effectively address organizational and user needs.
+![Framework-based interface coursework](User%20Interface%20Design%20and%20System%20Integration/UI_module_5.png)
 
-## Course Approach
+[Framework-based interface](User%20Interface%20Design%20and%20System%20Integration/) includes a Maven application and interface capture.
 
-This course uses a structured, application-focused approach to software engineering. Students progressively move from problem analysis and software design into implementation, integration, testing, enhancement, and evaluation while applying software engineering best practices throughout the development lifecycle.
+[Sunrise and sunset API integration](API%20Development%20and%20Integration/) includes service, view and test source plus existing screenshots.
 
-Key topics include:
+## Explore coursework
 
-- Software development lifecycle methodologies
-- Problem analysis and software-based solutions
-- Software design principles
-- Domain-driven design
-- Business strategy and application development
-- Data modeling and application architecture
-- Spring JPA integration
-- Security framework integration
-- Framework-based web interfaces
-- Feature implementation and integration testing
-- API integration and testing
-- Application enhancement and implementation
-- Sustainable software development
-- Artificial intelligence and the future of software development
+- [Foundations of Software Design](Foundations%20of%20Software%20Design/)
+- [Data Modeling and Life Cycle Planning](Data%20Modeling%20and%20Life%20Cycle%20Planning/)
+- [Software Design and Security](Software%20Design%20and%20Security/)
+- [Feature Development and Integration Testing](Feature%20Development%20and%20Integration%20Testing/)
+- [Software Sustainability and Planning](Software%20Sustainability%20and%20Planning/)
+- [AI Integration and Professional Portfolio Development](AI%20Integration%20and%20Professional%20Portfolio%20Development/)
 
-## Tools and Technologies
+## Skills
 
-Throughout the course, students work with software development concepts, frameworks, and technologies used to design, build, test, and manage modern applications, including:
-
-- Java
-- Spring JPA
-- Security frameworks
-- Web application frameworks
-- APIs
-- Git and GitHub
-- Software development lifecycle methodologies
-- Domain-driven design principles
-
-These technologies and practices provide opportunities to design application components, implement features, integrate services, test software behavior, and document development work using established software engineering practices.
-
-## Repository Contents
-
-This repository contains coursework and assignments completed throughout **CS-600 Software Design and Development**, including:
-
-- Module README files
-- Software design and analysis activities
-- Domain-driven design coursework
-- Data modeling assignments
-- Spring JPA integration activities
-- Security framework integration work
-- Web interface implementation activities
-- Feature implementation and integration testing
-- API integration and testing activities
-- Software development lifecycle analyses
-- Short papers and discussion assignments
-- Application enhancement project
-- GitHub portfolio documentation
-
-The projects and documentation within this repository demonstrate the practical application of software design, development, testing, integration, and lifecycle methodologies used to create scalable and maintainable software solutions.
+Java, Spring Boot, Spring Data JPA, Thymeleaf, Spring Security, PostgreSQL, Maven, service-layer validation, API integration, data modeling and lifecycle planning.
